@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 99%;
+  --foreground: 217 33% 17%;
+  --border: 214 32% 91%;
+  --ring: 205 85% 35%;
+  --primary: 209 79% 33%;
+  --primary-foreground: 210 40% 98%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 39%;
+  --accent: 184 59% 46%;
+  --accent-foreground: 210 40% 98%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.bn {
+  font-family: var(--font-bangla), ui-sans-serif, system-ui, sans-serif;
+}
+
+.en {
+  font-family: var(--font-english), ui-sans-serif, system-ui, sans-serif;
+}
