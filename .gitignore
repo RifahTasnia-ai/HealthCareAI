@@ -16,6 +16,7 @@ build/
 # misc
 .DS_Store
 *.pem
+img/GitHub CMD Login Logout*
 
 # debug
 npm-debug.log*
